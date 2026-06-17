@@ -1,0 +1,6 @@
+{
+  "name": "ForAndSeek-Mobile Blueprint",
+  "description": "Interactive mobile blueprint, Kotlin MVVM boilerplate, and REST API workspace for the ForAndSeek Village Information System (SID).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
